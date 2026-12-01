@@ -1,0 +1,14 @@
+.venv/
+raw/
+__pycache__/
+.env
+.env.*
+pgpass.conf
+.pgpass
+pg_service.conf
+.pg_service.conf
+*.pbix
+staging-verification.json
+staging-first-load-verification.json
+reporting-verification.json
+retail-orders-release-test.json

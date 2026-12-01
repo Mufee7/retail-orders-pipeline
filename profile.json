@@ -1,0 +1,142 @@
+{
+  "source": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+  "requested_version": 2,
+  "orders": {
+    "rows": 99441,
+    "columns": [
+      "order_id",
+      "customer_id",
+      "order_status",
+      "order_purchase_timestamp",
+      "order_approved_at",
+      "order_delivered_carrier_date",
+      "order_delivered_customer_date",
+      "order_estimated_delivery_date"
+    ],
+    "archive_sha256": "3fbb7ac9469098e4e216f3b555d3aa1de543266fd1bcccb5a8c02d6240025692",
+    "csv_sha256": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+    "missing": {
+      "order_id": 0,
+      "customer_id": 0,
+      "order_status": 0,
+      "order_purchase_timestamp": 0,
+      "order_approved_at": 160,
+      "order_delivered_carrier_date": 1783,
+      "order_delivered_customer_date": 2965,
+      "order_estimated_delivery_date": 0
+    },
+    "candidate_key": [
+      "order_id"
+    ],
+    "null_key_rows": 0,
+    "distinct_keys": 99441,
+    "duplicate_key_rows_beyond_first": 0,
+    "timestamp_parsing": {
+      "order_purchase_timestamp": {
+        "parsed": 99441,
+        "missing": 0,
+        "invalid": 0
+      },
+      "order_approved_at": {
+        "parsed": 99281,
+        "missing": 160,
+        "invalid": 0
+      },
+      "order_delivered_carrier_date": {
+        "parsed": 97658,
+        "missing": 1783,
+        "invalid": 0
+      },
+      "order_delivered_customer_date": {
+        "parsed": 96476,
+        "missing": 2965,
+        "invalid": 0
+      },
+      "order_estimated_delivery_date": {
+        "parsed": 99441,
+        "missing": 0,
+        "invalid": 0
+      }
+    }
+  },
+  "order_items": {
+    "rows": 112650,
+    "columns": [
+      "order_id",
+      "order_item_id",
+      "product_id",
+      "seller_id",
+      "shipping_limit_date",
+      "price",
+      "freight_value"
+    ],
+    "archive_sha256": "02d4500597b8ae0a798bbfccf4f49b5f5db12537b5085c0a08613cecbd7070c0",
+    "csv_sha256": "0bc4d068c4fe38cbb01bd90e8746e3c613fe7b4baef75fab7b0e329701c3e279",
+    "missing": {
+      "order_id": 0,
+      "order_item_id": 0,
+      "product_id": 0,
+      "seller_id": 0,
+      "shipping_limit_date": 0,
+      "price": 0,
+      "freight_value": 0
+    },
+    "candidate_key": [
+      "order_id",
+      "order_item_id"
+    ],
+    "null_key_rows": 0,
+    "distinct_keys": 112650,
+    "duplicate_key_rows_beyond_first": 0,
+    "timestamp_parsing": {
+      "shipping_limit_date": {
+        "parsed": 112650,
+        "missing": 0,
+        "invalid": 0
+      }
+    }
+  },
+  "join": {
+    "orders_with_items": 98666,
+    "orders_without_items": 775,
+    "orders_without_items_by_status": {
+      "unavailable": 603,
+      "canceled": 164,
+      "created": 5,
+      "shipped": 1,
+      "invoiced": 2
+    },
+    "item_order_ids_without_orders": 0,
+    "item_rows_without_orders": 0,
+    "matched_orders_by_item_count": {
+      "1": 88863,
+      "2": 7516,
+      "3": 1322,
+      "4": 505,
+      "5": 204,
+      "6": 198,
+      "7": 22,
+      "8": 8,
+      "9": 3,
+      "10": 8,
+      "11": 4,
+      "12": 5,
+      "13": 1,
+      "14": 2,
+      "15": 2,
+      "20": 2,
+      "21": 1
+    }
+  },
+  "delivery": {
+    "delivered_status_without_actual": 8,
+    "actual_with_other_status": 6,
+    "actual_before_purchase": 0,
+    "actual_before_carrier": 23,
+    "carrier_before_approval": 1359,
+    "estimate_calendar_date_before_purchase": 0,
+    "actual_calendar_date_after_estimate": 6535,
+    "orders_with_actual_and_estimate": 96476,
+    "estimate_with_nonmidnight_time": 0
+  }
+}
