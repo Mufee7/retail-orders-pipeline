@@ -1,6 +1,10 @@
-# Retail Orders Pipeline · Dataset profiling
+# Retail Orders Pipeline
 
-Scope: local, noncommercial profiling of two Olist files on Windows. PostgreSQL and SQL are planned for a later milestone. No database is needed here.
+A Python and PostgreSQL pipeline that validates and loads Olist retail data, builds a SQL view with one row per order, and feeds a Power BI dashboard for delivery performance and data quality.
+
+The verified local load contains **99,441 orders** and **112,650 line items**. Replaying the same snapshot left the data unchanged. A forced failure rolled back all writes. Of 96,476 orders with both delivery dates recorded, 6,535 (6.77%) arrived after the recorded estimated delivery date.
+
+The project runs locally on Windows using one static snapshot for noncommercial analysis.
 
 Source: Brazilian E-Commerce Public Dataset by Olist, version 2 requested from the publisher's Kaggle listing.
 https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
