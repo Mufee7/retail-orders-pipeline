@@ -6,6 +6,19 @@ The verified local load contains **99,441 orders** and **112,650 line items**. R
 
 The project runs locally on Windows using one static snapshot for noncommercial analysis.
 
+## Run the synthetic SQL demo
+
+With Node.js 22+ and npm, run these from the repository root:
+
+```sh
+npm --prefix demo ci --ignore-scripts
+npm --prefix demo run smoke
+```
+
+The first command installs one locked dependency (PGlite). The second runs the existing reporting SQL and filter query against six synthetic orders in an embedded PostgreSQL database. No Kaggle download, database server, credentials, or Power BI installation is needed. It checks one row per order, same-day versus late delivery, missing dates, and a blank rate when no orders qualify. Expect **2 of 4 eligible** fixture orders to be late (50%); these are demonstration figures, not the Olist results above.
+
+[View the historical Power BI capture](docs/power-bi-dashboard.png). The smoke check does not reproduce that capture, test the loader or refresh the report.
+
 Source: Brazilian E-Commerce Public Dataset by Olist, version 2 requested from the publisher's Kaggle listing.
 https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
